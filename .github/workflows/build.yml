@@ -14,12 +14,12 @@ jobs:
   fmt:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
         with:
           submodules: true
 
       - name: Check Rust formatting
-        uses: actions-rs/cargo@v1
+        uses: actions-rs/cargo@844f36862e911db73fe0815f00a4a2602c279505 # v1.0.3
         with:
           command: fmt
           args: --all -- --check
@@ -40,12 +40,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       with:
         submodules: true
 
     - name: cache-build-artifacts
-      uses: actions/cache@v2
+      uses: actions/cache@2b250bc32ad02700b996b496c14ac8c2840a2991 # v2.1.8
       with:
         path: |
           ~/.rustup/toolchains
@@ -137,12 +137,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       with:
         submodules: true
 
     - name: cache-build-artifacts
-      uses: actions/cache@v2
+      uses: actions/cache@2b250bc32ad02700b996b496c14ac8c2840a2991 # v2.1.8
       with:
         path: |
           ~/.rustup/toolchains

@@ -21,7 +21,7 @@ jobs:
 
      steps:
        - name: Build maintainer image
-         uses: actions/checkout@v2
+         uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
          with:
            submodules: true
 
@@ -34,7 +34,7 @@ jobs:
            docker-compose -f docker/docker-compose.yml build
 
        - name: Login to Docker Hub
-         uses: docker/login-action@v1
+         uses: docker/login-action@dd4fa0671be5250ee6f50aedf4cb05514abda2c7 # v1.14.1
          with:
            username: ${{ secrets.TECHOPSDOCKERHUB_USERNAME }}
            password: ${{ secrets.TECHOPSDOCKERHUB_TOKEN }}
